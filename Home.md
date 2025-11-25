@@ -14,9 +14,9 @@ A Java-based Multi-Player Jeopardy Game that supports 1-4 players with features 
 - Automated testing suite
 
 ## Team Members
-- Nie-l Constance - [Role/Responsibilities]
--  - [Role/Responsibilities] 
-- [Member 3 Name] [Role/Responsibilities]
+- Name: Nie-l Constance | ID#: 816041818 - [Role/Responsibilities]
+- Name: Darryl Augustine | ID#: 816039124 - [Role/Responsibilities] 
+- Name: Shivan Kissoon | ID#: 816036566 [Role/Responsibilities]
 
 ## Quick Links
 - [Design Documentation](Design)
