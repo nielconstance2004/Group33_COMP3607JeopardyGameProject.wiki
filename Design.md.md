@@ -58,4 +58,4 @@ The application follows a layered architecture with clear separation of concerns
 - GameEngine depends on ScoringStrategy interface, not concrete implementations
 
 ## Class Diagram
-<img width="1596" height="1546" alt="COMP 3607 Diagrams-Project - Class Diagram drawio (1)" src="https://github.com/user-attachments/assets/e2daa4be-6ad8-4a75-b51d-96d1126a00b2" />
+<img width="1197" height="1160" alt="COMP 3607 Diagrams-Project - Class Diagram drawio (2)" src="https://github.com/user-attachments/assets/11362ce7-a448-4555-96f6-dd96a7b4f0b1" />
