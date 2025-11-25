@@ -32,28 +32,28 @@ The application follows a layered architecture with clear separation of concerns
 
 ## SOLID Principles Application
 
-### Single Responsibility Principle
+### Single Responsibility Principle (SRP)
 - Each class has a single, well-defined responsibility
 - Examples: 
   - CsvQuestionLoader only handles CSV parsing
   - ReportGenerator only handles report creation
   - SimpleScoringStrategy only handles scoring logic
 
-### Open/Closed Principle
+### Open/Closed Principle (OCP)
 - Systems are open for extension but closed for modification
 - Examples:
   - New file formats can be added without modifying existing loaders
   - New scoring strategies can be added without changing game engine
 
-### Liskov Substitution Principle
+### Liskov Substitution Principle (LSP)
 - All QuestionLoader implementations are interchangeable
 - All ScoringStrategy implementations can be substituted
 
-### Interface Segregation Principle
+### Interface Segregation Principle (ISP)
 - Small, focused interfaces (QuestionLoader, ScoringStrategy)
 - Clients only depend on methods they use
 
-### Dependency Inversion Principle
+### Dependency Inversion Principle (DIP)
 - High-level modules depend on abstractions
 - GameEngine depends on ScoringStrategy interface, not concrete implementations
 
