@@ -1,5 +1,3 @@
-# Design Documentation
-
 ## Architecture Overview
 The application follows a layered architecture with clear separation of concerns:
 
