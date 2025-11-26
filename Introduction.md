@@ -1,5 +1,3 @@
-# Introduction
-
 ## Team Members
 - Name: Nie-l Constance | ID#: 816041818 - [Role/Responsibilities]
 - Name: Darryl Augustine | ID#: 816039124 - [Role/Responsibilities] 
