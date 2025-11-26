@@ -161,6 +161,3 @@ The architecture supports easy addition of:
 - Different report formats
 - Additional game modes
 - Enhanced logging capabilities
-
-## Class Diagram
-<img width="1197" height="1160" alt="COMP 3607 Diagrams-Project - Class Diagram drawio (2)" src="https://github.com/user-attachments/assets/11362ce7-a448-4555-96f6-dd96a7b4f0b1" />
