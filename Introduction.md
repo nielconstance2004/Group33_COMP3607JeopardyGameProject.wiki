@@ -1,7 +1,7 @@
 ## Team Members
-- Name: Nie-l Constance | ID#: 816041818 - [Role/Responsibilities]
-- Name: Darryl Augustine | ID#: 816039124 - [Role/Responsibilities] 
-- Name: Shivan Kissoon | ID#: 816036566 [Role/Responsibilities]
+- Name: Nie-l Constance | ID#: 816041818 
+- Name: Darryl Augustine | ID#: 816039124
+- Name: Shivan Kissoon | ID#: 816036566
 
 ## Project Scope
 The Multi-Player Jeopardy Game is a Java console application that:
